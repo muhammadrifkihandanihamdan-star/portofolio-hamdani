@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Muhammad Rifki Hamdani">
+  <title>Hamdani | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">H<span>.</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="home">Beranda</a>
+      <a href="#about" data-i18n="about">Tentang</a>
+      <a href="#projects" data-i18n="projects">Projek</a>
+      <a href="#contact" data-i18n="contact">Kontak</a>
+    </div>
+      <button id="themeBtn" class="theme-btn" type="button"
+    aria-label="Ganti tema" title="Ganti tema">
+    <i class="fas fa-sun"></i>
+</button>
+<div class="nav-actions">
+      <button id="languageBtn" class="language-btn" type="button" aria-label="Ganti bahasa">ID <i class="fas fa-globe"></i></button>
+      <button id="menuBtn" class="menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <section id="home" class="section hero">
+    <div class="geometry geo-one"></div><div class="geometry geo-two"></div><div class="geometry geo-three"></div>
+    <div class="hero-content reveal">
+      <div class="status"><span class="status-dot"></span><span data-i18n="welcome_message">Selamat datang di portofolio saya</span></div>
+      <div class="profile-frame"><img src="assets/profil.jpg.jpeg" alt="Foto Muhammad Rifki Hamdani"></div>
+      <p class="small-title" data-i18n="hello_i_am">HELLO, I'M</p>
+      <h1>MUHAMMAD RIFKI<br><span>HAMDANI</span></h1>
+      <h3 class="typing-line"><span data-i18n="my_profession">Saya adalah seorang</span> <span id="typing"></span></h3>
+      <p class="hero-description" data-i18n="about_me">Seorang pelajar yang tertarik dengan dunia teknologi, pemrograman, dan desain digital.</p>
+      <div class="hero-buttons"><a href="#projects" class="btn-primary"><span data-i18n="view_projects">Lihat Projek</span> <i class="fas fa-arrow-right"></i></a><a href="#contact" class="btn-outline" data-i18n="contact_me">Hubungi Saya</a></div>
+      <div class="social-icons">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i><span data-i18n="scroll_down">Scroll Down</span></a>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-heading reveal"><p class="section-label" data-i18n="get_to_know">KENALI SAYA</p><h2><span data-i18n="about_heading">Tentang Saya</span></h2><p data-i18n="about_subtitle">Kenali lebih dekat siapa saya.</p></div>
+    <div class="about-grid">
+      <div class="glass-card about-card reveal">
+        <h3 data-i18n="profile_info">👨‍💻 Keterangan Profil</h3>
+        <div class="profile-details">
+          <p><strong>Nama:</strong> Muhammad Rifki Hamdani</p>
+          <p><strong>Sekolah:</strong> SMK Krian 1 Sidoarjo</p>
+          <p><strong>Kelas:</strong> X RPL 4</p>
+          <p><strong>Absen:</strong> [25]</p>
+          <p><strong>Hobi:</strong> Bersepeda dan belajar membuat website </p>
+        </div>
+        <p class="about-text" data-i18n="about_bio">Halo! Saya Muhammad Rifki Hamdani. Saya adalah seorang pelajar smk yang sedang mempelajari dunia pemrograman, desain UI/UX, dan pengembangan website. Saya senang mencoba hal baru, mengembangkan kemampuan, serta membuat berbagai projek digital.</p>
+      </div>
+      <div class="about-photo reveal"><div class="photo-decoration"></div><img src="assets/profil.jpg.jpeg" alt="Foto pribadi Muhammad Rifki Hamdani"><div class="photo-caption"><span>STUDENT</span><h3>Creative Mind.</h3></div></div>
+    </div>
+    <div class="glass-card purpose-card reveal"><h3 data-i18n="website_purpose">🎯 Tujuan Website Ini</h3><p data-i18n="purpose_text">Website ini dibuat sebagai tempat untuk memperkenalkan diri, menampilkan hasil karya, mendokumentasikan pengalaman belajar, dan menunjukkan perkembangan kemampuan saya di bidang teknologi.</p></div>
+  </section>
+
+  <section id="story" class="section">
+    <div class="section-heading reveal"><p class="section-label" data-i18n="my_journey">PERJALANAN SAYA</p><h2 data-i18n="story_heading">Cerita Singkat</h2><p data-i18n="story_subtitle">Perjalanan saya dalam belajar dan berkembang.</p></div>
+    <div class="story-grid">
+      <div class="story-card reveal"><h3 data-i18n="story_title">📖 Cerita Singkat Saya</h3><p data-i18n="story_text_1">Perjalanan saya di dunia teknologi dimulai dari rasa penasaran terhadap komputer dan bagaimana sebuah website dibuat. Seiring waktu, saya mulai belajar HTML, CSS, JavaScript, Python, serta desain UI/UX.</p><p data-i18n="story_text_2">Saya menyadari bahwa belajar coding membutuhkan proses, ketekunan, dan kreativitas. Karena itu, saya terus mencoba membuat projek baru untuk meningkatkan kemampuan dan pengalaman.</p><p data-i18n="story_text_3">Saya berharap suatu hari nanti dapat menjadi seorang developer yang mampu menciptakan karya digital bermanfaat.</p></div>
+      <div class="story-photo reveal"><img src="assets/profil2.jpg.jpeg" alt="Foto kegiatan"><div class="photo-overlay">MY JOURNEY ✦</div></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="section-heading reveal"><p class="section-label" data-i18n="my_work">KARYA SAYA</p><h2 data-i18n="projects_heading">Projek Saya</h2><p data-i18n="projects_subtitle">Beberapa karya yang pernah saya kerjakan.</p></div>
+    <div class="project-grid">
+      <article class="project-card reveal"><div class="project-icon"><i class="fas fa-globe"></i></div><span class="project-number">01 / WEB</span><h3 data-i18n="project_portfolio_title">Website Portofolio</h3><p data-i18n="project_portfolio_desc">Website pribadi untuk memperkenalkan diri dan menampilkan karya.</p><div class="tech-tags"><span>HTML</span><span>CSS</span><span>JS</span></div><a href="#" class="project-link"><span data-i18n="view_project_link">Lihat Projek</span> <i class="fas fa-arrow-right"></i></a></article>
+      <article class="project-card reveal"><div class="project-icon"><i class="fas fa-calculator"></i></div><span class="project-number">02 / PYTHON</span><h3 data-i18n="project_calculator_title">Kalkulator Python</h3><p data-i18n="project_calculator_desc">Aplikasi kalkulator sederhana dengan operasi matematika.</p><div class="tech-tags"><span>Python</span></div><a href="#" class="project-link"><span data-i18n="view_project_link">Lihat Projek</span> <i class="fas fa-arrow-right"></i></a></article>
+      <article class="project-card reveal"><div class="project-icon"><i class="fas fa-building-columns"></i></div><span class="project-number">03 / PYTHON</span><h3 data-i18n="project_atm_title">Program ATM</h3><p data-i18n="project_atm_desc">Program simulasi ATM dengan fitur cek saldo dan transaksi.</p><div class="tech-tags"><span>Python</span></div><a href="#" class="project-link"><span data-i18n="view_project_link">Lihat Projek</span> <i class="fas fa-arrow-right"></i></a></article>
+      <article class="project-card reveal"><div class="project-icon"><i class="fas fa-palette"></i></div><span class="project-number">04 / DESIGN</span><h3 data-i18n="project_ui_title">Desain UI/UX</h3><p data-i18n="project_ui_desc">Rancangan tampilan antarmuka aplikasi dengan Figma.</p><div class="tech-tags"><span>Figma</span><span>UI/UX</span></div><a href="#" class="project-link"><span data-i18n="view_project_link">Lihat Projek</span> <i class="fas fa-arrow-right"></i></a></article>
+    </div>
+  </section>
+
+  <section id="achievements" class="section">
+    <div class="section-heading reveal"><p class="section-label" data-i18n="my_achievements">PENCAPAIAN SAYA</p><h2 data-i18n="achievements_heading">Prestasi & Sertifikat</h2><p data-i18n="achievements_subtitle">Dokumentasi pencapaian dan pengalaman belajar.</p></div>
+    <div class="achievement-grid">
+      <!-- SERTIFIKAT HTML SOLOLEARN -->
+<article class="achievement-card certificate-card reveal">
+
+    <a href="assets/sertifikat-html.png"
+       target="_blank"
+       rel="noopener"
+       class="certificate-image-link">
+
+        <img
+            src="assets/sertifikat-html.png"
+            alt="Sertifikat Introduction to HTML dari Sololearn"
+            class="certificate-image"
+        >
+
+    </a>
+
+    <h3>Sertifikat Introduction to HTML</h3>
+
+    <p>
+        Telah menyelesaikan kursus Introduction to HTML
+        dari Sololearn.
+    </p>
+
+    <span>2026</span>
+
+    <a href="assets/sertifikat-html.png"
+       target="_blank"
+       rel="noopener"
+       class="certificate-button">
+        Lihat Sertifikat
+    </a>
+
+</article>
+      <article class="achievement-card reveal"><div class="achievement-icon">🏆</div><h3>Prestasi Pertama</h3><p>[Prestasi pertama yang telah saya raih adalah mengikuti munaqosah santri yang diadakan di adakan oleh smp saya,yaitu smp hasjim asj'ari tulangan]</p><span>2025</span></article>
+      <article class="achievement-card certificate-card reveal">
+        <a href="assets/sertifikat1.jpeg" target="_blank" rel="noopener" class="certificate-image-link">
+          <img src="assets/sertifikat1.jpeg" alt="Sertifikat Munaqosah santri Muhammad Rifki Hamdani" class="certificate-image">
+        </a>
+        <h3>Sertifikat Pelatihan</h3>
+        <p>Munaqosah santri</p>
+        <span>2025</span>
+        <a href="assets/sertifikat1.jpeg" target="_blank" rel="noopener" class="certificate-button">Lihat Sertifikat</a>
+      </article>
+      <article class="achievement-card reveal"><div class="achievement-icon">💻</div><h3>Project Achievement</h3><p>[Program ATM Sederhana – dibuat menggunakan Python.
+      Program Kasir Sederhana – dibuat menggunakan Python.]</p><span>2026</span></article>
+    </div>
+  </section>
+
+  <section id="thanks" class="section thanks-section">
+    <div class="thanks-content reveal"><div class="thanks-symbol">✦</div><p class="section-label" data-i18n="end_portfolio">AKHIR PORTOFOLIO SAYA</p><h2 data-i18n="thanks_heading">Terima kasih sudah mengunjungi web ini, semoga kalian senang.</h2><p class="web-by">Web by Hamdani © 2026</p></div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-heading reveal"><p class="section-label" data-i18n="get_in_touch">HUBUNGI SAYA</p><h2 data-i18n="contact_heading">📞 Kontak Saya</h2><p data-i18n="contact_subtitle">Silakan hubungi saya melalui informasi berikut.</p></div>
+    <div class="contact-box reveal">
+      <div class="contact-item"><i class="fas fa-house"></i><div><h4>Alamat</h4><p>[Isi alamat kamu]</p></div></div>
+      <div class="contact-item"><i class="fas fa-envelope"></i><div><h4>Gmail</h4><p>[Isi alamat Gmail kamu]</p></div></div>
+      <div class="contact-item"><i class="fas fa-phone"></i><div><h4>Nomor Telepon</h4><p>[Isi nomor telepon kamu]</p></div></div>
+      <div class="contact-item"><i class="fab fa-github"></i><div><h4>GitHub</h4><p><a href="https://github.com/" target="_blank" rel="noopener">Kunjungi GitHub Saya</a></p></div></div>
+      <div class="contact-item">
+    <i class="fab fa-linkedin"></i>
+    <div>
+        <h4>LinkedIn</h4>
+        <p>
+            <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/muhammadrifkihandani-hamdan-85ba2a437/?utm_source=chatgpt.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Profil LinkedIn Saya
+            </a>
+        </p>
+    </div>
+</div>
+    </div>
+    <div class="contact-social reveal"><a href="https://instagram.com/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a><a href="https://tiktok.com/" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i> TikTok</a><a href="https://github.com/" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div>
+  </section>
+
+  <footer><p>© 2026 Muhammad Rifki Hamdani. All Rights Reserved.</p><a href="#home"><i class="fas fa-arrow-up"></i> Back to Top</a></footer>
+
+  <!-- CUSTOM CURSOR ROBOT BLUE NEON -->
+<div id="customCursor">
+
+    <div class="cursor-message">
+        Klik untuk menjelajahi! 🚀
+    </div>
+
+    <div class="cursor-robot">
+
+        <!-- KEPALA ROBOT -->
+        <div class="robot-head">
+            <div class="robot-antenna"></div>
+
+            <div class="robot-eyes">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- BADAN ROBOT -->
+        <div class="robot-body">
+            <div class="robot-core"></div>
+        </div>
+
+        <!-- TANGAN -->
+        <div class="robot-arm left"></div>
+        <div class="robot-arm right"></div>
+
+        <!-- KAKI -->
+        <div class="robot-leg left"></div>
+        <div class="robot-leg right"></div>
+
+    </div>
+
+    <!-- LINGKARAN CURSOR -->
+    <div class="cursor-ring">
+        <div class="cursor-dot"></div>
+    </div>
+
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
